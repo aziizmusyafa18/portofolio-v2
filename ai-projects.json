@@ -1,4 +1,8 @@
 {
+  "aziizmusyafa18/absen-digital": {
+    "description": "Project dan eksperimen pengembangan web.",
+    "aiGenerated": false
+  },
   "aziizmusyafa18/ridawedding": {
     "description": "Project dan eksperimen pengembangan web.",
     "aiGenerated": false
@@ -17,10 +21,6 @@
   },
   "aziizmusyafa18/khodrat-manajemen-keuangan": {
     "description": "aplikasi pengelola keuangan dengan native language dan spreadsheet",
-    "aiGenerated": false
-  },
-  "aziizmusyafa18/absen-digital": {
-    "description": "Project dan eksperimen pengembangan web.",
     "aiGenerated": false
   },
   "aziizmusyafa18/zana-wedding": {
